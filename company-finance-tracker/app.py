@@ -4,11 +4,12 @@ from contextlib import closing
 import numpy as np
 import pandas as pd
 import streamlit as st
+from pathlib import Path
 from sklearn.linear_model import LinearRegression
 
 st.set_page_config(page_title="Company Finance Tracker", layout="wide")
 
-DB = "company.db"
+DB = str(Path(__file__).parent / "company.db")
 
 
 def run_query(sql, params=()):

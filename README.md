@@ -29,3 +29,5 @@ python -m streamlit run app.py
 - `charts.py`: matplotlib charts
 - `forecast.py`: forecasting model with train/test evaluation
 - `app.py`: the Streamlit dashboard
+- Live demo: https://company-finance-tracker-ntlyt5frmwap6jpytrnb9i.streamlit.app/
+
